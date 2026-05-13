@@ -1,0 +1,168 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #fff;
+    background: linear-gradient(135deg, #007BFF 0%, #28A745 100%); /* Azul a verde para tecnología e innovación */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    background-color: rgba(108, 117, 125, 0.8); /* Gris para modernidad */
+}
+
+.logo h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #007BFF; /* Azul para tecnología */
+    font-weight: 700;
+}
+
+header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #28A745; /* Verde para innovación */
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #fff;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.promotion {
+    max-width: 800px;
+    background-color: rgba(108, 117, 125, 0.8); /* Gris para modernidad */
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.promotion h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #007BFF; /* Azul */
+}
+
+.promotion p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+.items {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.item {
+    flex: 1;
+    min-width: 250px;
+    margin: 1rem;
+}
+
+.item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.item p {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #007BFF; /* Azul */
+}
+
+.message {
+    margin-bottom: 2rem;
+}
+
+.urgent {
+    color: #FF8C00; /* Naranja para urgencia tecnológica */
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.claim-btn {
+    background-color: #28A745; /* Verde */
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.claim-btn:hover {
+    background-color: #218838; /* Verde más oscuro */
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(108, 117, 125, 0.8); /* Gris */
+    color: #fff;
+}
+    color: #000;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.claim-btn:hover {
+    background-color: #FFA500; /* Naranja para interacción */
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+/* Responsiva */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .promotion h2 {
+        font-size: 2rem;
+    }
+    .items {
+        flex-direction: column;
+        align-items: center;
+    }
+    .item {
+        min-width: 200px;
+    }
+    .claim-btn {
+        width: 100%;
+        padding: 1.5rem;
+    }
+}
